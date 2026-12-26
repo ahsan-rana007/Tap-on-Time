@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 5d4f0cc84ba2ff34d80578d00a921369
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: stompy_white_128
+  - first:
+      213: 21300002
+    second: Filter-50
+  - first:
+      213: 21300004
+    second: spider-64
+  - first:
+      213: 21300006
+    second: Logo
+  - first:
+      213: 21300008
+    second: Circle
+  - first:
+      213: 21300010
+    second: info-64
+  - first:
+      213: 21300012
+    second: outline-64
+  - first:
+      213: 21300014
+    second: clipboard-50
+  - first:
+      213: 21300016
+    second: heart_monitor-64
+  - first:
+      213: 21300018
+    second: feedback-64
+  - first:
+      213: 21300020
+    second: PinDot_Outline@2x
+  - first:
+      213: 21300022
+    second: trash2-50
+  - first:
+      213: 21300024
+    second: menu-25
+  - first:
+      213: 21300026
+    second: RoundedCorner-5px@2x
+  - first:
+      213: 21300028
+    second: pin-50
+  - first:
+      213: 21300030
+    second: footer_lodyas
+  - first:
+      213: 21300032
+    second: message-64
+  - first:
+      213: 21300034
+    second: menu-50
+  - first:
+      213: 21300036
+    second: RoundedCorner-2px
+  - first:
+      213: 21300038
+    second: menu-32
+  - first:
+      213: 21300040
+    second: trash2-32
+  - first:
+      213: 21300042
+    second: down-50
+  - first:
+      213: 21300044
+    second: Alert
+  - first:
+      213: 21300046
+    second: close-50
+  - first:
+      213: 21300048
+    second: loading@2x
+  - first:
+      213: 21300050
+    second: RoundedCorner-5px
+  - first:
+      213: 21300052
+    second: console-64
+  - first:
+      213: 21300054
+    second: RoundedCorner-2px@2x
+  - first:
+      213: 21300056
+    second: refresh-50
+  - first:
+      213: 21300058
+    second: NumberButton_Outline@2x
+  - first:
+      213: 21300060
+    second: PinDot_Fill@2x
+  - first:
+      213: 21300062
+    second: NumberButton_Fill@2x
+  - first:
+      213: 21300064
+    second: open-dropdown-50
+  - first:
+      213: 21300066
+    second: collapse-32
+  - first:
+      213: 21300068
+    second: Logo@2x
+  - first:
+      213: 21300070
+    second: pin-64
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 65
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stompy_white_128
+      rect:
+        serializedVersion: 2
+        x: 132.02675
+        y: 208.07613
+        width: 98.97325
+        height: 97.89713
+      alignment: 9
+      pivot: {x: 0.48470923, y: 0.47931823}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -48.51338, y: -43.024685}
+        - {x: -49.51338, y: -39.024685}
+        - {x: -49.51338, y: 48.975315}
+        - {x: 29.486622, y: 48.975315}
+        - {x: 49.48662, y: 24.975317}
+        - {x: 49.48662, y: -19.024685}
+        - {x: 26.486622, y: -49.024685}
+        - {x: -27.513378, y: -49.024685}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77e20ba698244c54b36f98d123ecd4fd
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Filter-50
+      rect:
+        serializedVersion: 2
+        x: 204.07613
+        y: 402.05133
+        width: 47.847755
+        height: 49.872562
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.5002487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7.999998, y: -16.987598}
+        - {x: -23.999998, y: 15.012403}
+        - {x: -23.999998, y: 25.012402}
+        - {x: 22.000002, y: 25.012402}
+        - {x: 24.000002, y: 24.012402}
+        - {x: 24.000002, y: -3.9875984}
+        - {x: 10.000002, y: -24.987598}
+        - {x: -4.999998, y: -24.987598}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd70bf6e168f49c4a79f7e7295a82b19
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spider-64
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 132
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 28, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 28}
+        - {x: -28, y: 32}
+        - {x: -17, y: 32}
+        - {x: -8, y: 23}
+        - {x: -5, y: 28}
+        - {x: 4, y: 32}
+        - {x: 28, y: 32}
+        - {x: 32, y: 30.000002}
+        - {x: 32, y: -20}
+        - {x: 31, y: -24}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 867904db6e0d457a9ba362fcec4219ad
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 380
+        width: 180
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -90, y: -9}
+        - {x: -90, y: 9}
+        - {x: 90, y: 9}
+        - {x: 90, y: -9}
+      physicsShape:
+      - - {x: -89, y: 9}
+        - {x: -90, y: 7}
+        - {x: -90, y: -2}
+        - {x: -87, y: -3}
+        - {x: -77, y: -3}
+        - {x: -88, y: -3}
+        - {x: -90, y: -4}
+        - {x: -90, y: -9}
+        - {x: -35, y: -9}
+        - {x: -35, y: 9}
+      - - {x: 90, y: 9}
+        - {x: 11, y: 9}
+        - {x: 7, y: -1}
+        - {x: 6, y: 8}
+        - {x: 4.9999995, y: 9}
+        - {x: -35, y: 9}
+        - {x: -35, y: -9}
+        - {x: 90, y: -9}
+      - - {x: -55, y: -4}
+        - {x: -53.999996, y: -3}
+        - {x: -53.999996, y: -4.9999995}
+        - {x: -53.999996, y: -4}
+      - - {x: 70, y: -3}
+        - {x: 71, y: -2}
+        - {x: 71, y: 1}
+        - {x: 68, y: 4}
+        - {x: 61, y: 3}
+        - {x: 70, y: 2}
+        - {x: 71, y: 3}
+        - {x: 71, y: -3}
+        - {x: 70, y: -2}
+      - - {x: -45.999996, y: 2}
+        - {x: -42.999996, y: 2}
+        - {x: -42.999996, y: -2}
+        - {x: -45.999996, y: -2}
+      - - {x: 26, y: 2}
+        - {x: 31, y: 3}
+        - {x: 29, y: 4}
+        - {x: 26, y: 1}
+        - {x: 26, y: -2}
+        - {x: 26.999998, y: -3}
+        - {x: 26, y: -2}
+      - - {x: 44, y: 2}
+        - {x: 48.999996, y: 3}
+        - {x: 47, y: 4}
+        - {x: 44, y: 1}
+        - {x: 44, y: -2}
+        - {x: 45, y: -3}
+        - {x: 44, y: -2}
+      - - {x: -74, y: 4}
+        - {x: -83, y: 4}
+        - {x: -83, y: 3}
+        - {x: -72, y: 2}
+        - {x: -72, y: 3}
+      - - {x: -59.999996, y: 3}
+        - {x: -65, y: 3}
+      - - {x: 83, y: 2}
+        - {x: 83, y: 3}
+        - {x: 79, y: 3}
+        - {x: 79, y: 2}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e222902927d4dd2b4f9831381812a67
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 132
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: -32}
+        - {x: -32, y: -21}
+        - {x: -32, y: 25}
+        - {x: -19, y: 32}
+        - {x: 16, y: 32}
+        - {x: 21, y: 31}
+        - {x: 32, y: 22}
+        - {x: 32, y: -24}
+        - {x: 16, y: -32}
+      physicsShape:
+      - - {x: 29, y: 21}
+        - {x: 14.999999, y: 31}
+        - {x: 12, y: 32}
+        - {x: -14.999999, y: 32}
+        - {x: -31, y: 22}
+        - {x: -32, y: 14}
+        - {x: -32, y: -14}
+        - {x: -26.999998, y: -19.999998}
+        - {x: -14.999999, y: -31}
+        - {x: -13, y: -32}
+        - {x: 13, y: -32}
+        - {x: 29.999998, y: -22}
+        - {x: 32, y: -12}
+        - {x: 32, y: 12}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d3595f5d13418f958d25954eb35cdf
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: info-64
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3, y: 9}
+        - {x: -4, y: 9}
+        - {x: -4, y: 18}
+        - {x: 4, y: 18}
+        - {x: 4, y: 10}
+        - {x: 2, y: 9}
+        - {x: 4, y: 8}
+        - {x: 4, y: -16}
+        - {x: 3, y: -18}
+        - {x: -2, y: -18}
+        - {x: -4, y: -17}
+        - {x: -4, y: 7}
+      - - {x: -21, y: -31}
+        - {x: -32, y: -16}
+        - {x: -32, y: 22}
+        - {x: -18, y: 32}
+        - {x: 21, y: 32}
+        - {x: 32, y: 18}
+        - {x: 32, y: -22}
+        - {x: 19, y: -32}
+        - {x: -16, y: -32}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33fd93045a9542c7afe19353bae91ac1
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: outline-64
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 200.07613
+        width: 64
+        height: 61.897125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49960122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3, y: 4.975317}
+        - {x: -25, y: 4.975317}
+        - {x: -25, y: 12.975317}
+        - {x: -26, y: 12.975317}
+        - {x: -26, y: -22.024683}
+        - {x: -24, y: -22.024683}
+        - {x: -25, y: -21.024683}
+        - {x: -25, y: -18.024683}
+        - {x: -23, y: -16.024683}
+        - {x: -5, y: -16.024683}
+        - {x: -3, y: -18.024683}
+        - {x: -3, y: -21.024683}
+        - {x: -4, y: -22.024683}
+        - {x: 26, y: -22.024683}
+        - {x: 26, y: 12.975317}
+        - {x: -4, y: 12.975317}
+        - {x: -3, y: 9.975317}
+      - - {x: -10, y: -4.024683}
+        - {x: -13, y: -1.024683}
+        - {x: -13, y: 3.975317}
+        - {x: 10, y: 3.975317}
+        - {x: 10, y: -1.024683}
+        - {x: 9, y: -4.024683}
+      - - {x: 3, y: -13.024683}
+        - {x: 0, y: -10.024683}
+        - {x: 0, y: -8.024683}
+        - {x: 3, y: -5.024683}
+        - {x: 20, y: -5.024683}
+        - {x: 23, y: -6.024683}
+        - {x: 23, y: -10.024683}
+        - {x: 22, y: -13.024683}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa17175937e041ebb477c00cf3b3a54a
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clipboard-50
+      rect:
+        serializedVersion: 2
+        x: 409.0761
+        y: 320.0761
+        width: 41.847755
+        height: 48.923878
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.4890021}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16.999998, y: 24.46194}
+        - {x: 21.000002, y: 24.46194}
+        - {x: 21.000002, y: -24.53806}
+        - {x: -19.999998, y: -24.53806}
+        - {x: -20.999998, y: -22.53806}
+        - {x: -20.999998, y: 22.46194}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5fca18205245e0847ce237c48bbad9
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart_monitor-64
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 380.2929
+        width: 64
+        height: 57.414215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7, y: -7}
+        - {x: -10, y: -10}
+        - {x: -13, y: -10}
+        - {x: -20, y: -5}
+        - {x: -26, y: -5}
+        - {x: -26, y: -21}
+        - {x: -5, y: -21}
+        - {x: -7, y: -19}
+        - {x: -8, y: -14}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a2d2a73c5f4485b67637755232154f
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feedback-64
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 208
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 32, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 14}
+        - {x: -29, y: 32}
+        - {x: 29, y: 32}
+        - {x: 32, y: 17}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 371c2318d93641adb8b2af65d2166f67
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinDot_Outline@2x
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 438
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15.000001, y: -15.000001}
+        - {x: -15.000001, y: 15.000001}
+        - {x: 15.000001, y: 15.000001}
+        - {x: 15.000001, y: -15.000001}
+      physicsShape:
+      - - {x: -12, y: 14.999999}
+        - {x: -14.999999, y: 9.999999}
+        - {x: -14.999999, y: -9}
+        - {x: -9.999999, y: -14.999999}
+        - {x: 9, y: -14.999999}
+        - {x: 14.999999, y: -9}
+        - {x: 14.999999, y: 14}
+        - {x: 11, y: 14.999999}
+      - - {x: -6, y: -9}
+        - {x: -9, y: -4}
+        - {x: -9.999999, y: 3}
+        - {x: -9, y: 4}
+        - {x: -9, y: 6}
+        - {x: -4, y: 9}
+        - {x: 3, y: 9.999999}
+        - {x: 4, y: 9}
+        - {x: 9, y: 6}
+        - {x: 9, y: 4}
+        - {x: 9.999999, y: -3}
+        - {x: 9, y: -4}
+        - {x: 6, y: -9}
+        - {x: 4, y: -9}
+        - {x: -3, y: -9.999999}
+        - {x: -4, y: -9}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c7042b27184d16a2cbffa4be6a6a2d
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trash2-50
+      rect:
+        serializedVersion: 2
+        x: 357.0761
+        y: 270
+        width: 47.847755
+        height: 50
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22.999998, y: -25}
+        - {x: -23.999998, y: -15.000001}
+        - {x: -23.999998, y: 22}
+        - {x: -13.999998, y: 25}
+        - {x: 20.000002, y: 25}
+        - {x: 24.000002, y: 23}
+        - {x: 24.000002, y: -1}
+        - {x: 20.000002, y: -24}
+        - {x: 19.000002, y: -25}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47eb657c68ce401594eba81dcedf5957
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: menu-25
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 442
+        width: 25
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -12.5, y: -12.5}
+        - {x: -12.5, y: 12.5}
+        - {x: 12.5, y: 12.5}
+        - {x: 12.5, y: -12.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e963520ced471a896ce9aca391cc57
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoundedCorner-5px@2x
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 68
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 10, y: 10, z: 10, w: 10}
+      outline:
+      - - {x: 32, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 32}
+        - {x: 32, y: 32}
+      physicsShape:
+      - - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+        - {x: 32, y: 28}
+        - {x: 28, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca02f0f82af543e0a6fb77466eb4aea2
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pin-50
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 266
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 11, y: -25}
+        - {x: -25, y: -25}
+        - {x: -25, y: -14}
+        - {x: -20, y: 10}
+        - {x: 4, y: 25}
+        - {x: 22, y: 25}
+        - {x: 25, y: 21}
+        - {x: 25, y: -14}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85008384e49d4680a22f6adca53dfc8f
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: footer_lodyas
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 128, y: -102}
+        - {x: -128, y: -102}
+        - {x: -128, y: 102}
+        - {x: 128, y: 102}
+      physicsShape:
+      - - {x: -128, y: 102}
+        - {x: -128, y: -102}
+        - {x: 128, y: -102}
+        - {x: 128, y: 102}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c18fa495237472cbd933fdbb7f75ae1
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: message-64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448.2929
+        width: 64
+        height: 49.414215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 32, y: -25}
+        - {x: -32, y: -25}
+        - {x: -32, y: 25}
+        - {x: 32, y: 25}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214fa737e31843038c2e27eff2b920e2
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: menu-50
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 448.2929
+        width: 50
+        height: 35.414215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 25, y: 12}
+        - {x: -25, y: 12}
+        - {x: -25, y: 18}
+        - {x: 25, y: 18}
+      - - {x: 25, y: -3}
+        - {x: -25, y: -3}
+        - {x: -25, y: 3}
+        - {x: 25, y: 3}
+      - - {x: 25, y: -18}
+        - {x: -25, y: -18}
+        - {x: -25, y: -12}
+        - {x: 25, y: -12}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd9cfb3434fc4a44a8d0e2ee7cbf3b29
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoundedCorner-2px
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 448
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 2, z: 2, w: 2}
+      outline:
+      - - {x: 16, y: -16}
+        - {x: -16, y: -16}
+        - {x: -16, y: 16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c433094f804629b501d57b2f815f35
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: menu-32
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 373.2929
+        width: 32
+        height: 27.414215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49999997}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 16, y: 5.999999}
+        - {x: -16, y: 5.999999}
+        - {x: -16, y: 13.999999}
+        - {x: 16, y: 13.999999}
+      - - {x: 16, y: -4.000001}
+        - {x: -16, y: -4.000001}
+        - {x: -16, y: 3.999999}
+        - {x: 16, y: 3.999999}
+      - - {x: 16, y: -14.000001}
+        - {x: -16, y: -14.000001}
+        - {x: -16, y: -6.000001}
+        - {x: 16, y: -6.000001}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c30d4cc066348a18e94faac03834ea8
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trash2-32
+      rect:
+        serializedVersion: 2
+        x: 358.0761
+        y: 406
+        width: 27.84776
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 14, y: -16}
+        - {x: -14, y: -16}
+        - {x: -14, y: 16}
+        - {x: 9, y: 16}
+        - {x: 14, y: 13}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 068fb639a9dd4db680ba75e189729f28
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: down-50
+      rect:
+        serializedVersion: 2
+        x: 256.0761
+        y: 402.0761
+        width: 27.847757
+        height: 38.847755
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.5128708}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -0.9999981, y: -19.499998}
+        - {x: -13.999998, y: -8.499998}
+        - {x: -13.999998, y: 19.500002}
+        - {x: 9.000002, y: 19.500002}
+        - {x: 14.000002, y: 1.5000019}
+        - {x: 14.000002, y: -10.499998}
+        - {x: 1.0000019, y: -19.499998}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435c64366ee44820b12c0e2550b13b9f
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alert
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 0
+        width: 7
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3.5, y: -26}
+        - {x: -3.5, y: 26}
+        - {x: 3.5, y: 26}
+        - {x: 3.5, y: -26}
+      physicsShape:
+      - - {x: -3.5, y: -26}
+        - {x: 3.5, y: -26}
+        - {x: 3.5, y: -17}
+        - {x: -3.5, y: -17}
+      - - {x: -3.5, y: 26}
+        - {x: -3.5, y: -13}
+        - {x: 3.5, y: -13}
+        - {x: 3.5, y: 26}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2795588cafbb4e9e8db4d1818b8edae9
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: close-50
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 276
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -11, y: -12}
+        - {x: -12, y: -10}
+        - {x: -12, y: 12}
+        - {x: 12, y: 12}
+        - {x: 12, y: -12}
+      - - {x: 20, y: -1}
+        - {x: 19, y: 2}
+        - {x: 19, y: 6}
+        - {x: 16, y: 11}
+        - {x: 11, y: 16}
+        - {x: 6, y: 19}
+        - {x: 2, y: 19}
+        - {x: 1, y: 20}
+        - {x: -2, y: 19}
+        - {x: -6, y: 19}
+        - {x: -11, y: 16}
+        - {x: -16, y: 11}
+        - {x: -19, y: 6}
+        - {x: -19, y: 2}
+        - {x: -20, y: 1}
+        - {x: -19, y: -2}
+        - {x: -19, y: -6}
+        - {x: -16, y: -11}
+        - {x: -11, y: -16}
+        - {x: -6, y: -19}
+        - {x: -2, y: -19}
+        - {x: -1, y: -20}
+        - {x: 2, y: -19}
+        - {x: 6, y: -19}
+        - {x: 11, y: -16}
+        - {x: 16, y: -11}
+        - {x: 19, y: -6}
+        - {x: 19, y: -2}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467b0d0467a7476285c74dd1e1131e29
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading@2x
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 25, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 32}
+        - {x: 19, y: 32}
+        - {x: 32, y: 29}
+        - {x: 32, y: -17}
+      physicsShape:
+      - - {x: 28, y: 19}
+        - {x: 19.999998, y: 19}
+        - {x: 11, y: 14}
+        - {x: 11, y: 2}
+        - {x: 14.999999, y: -4.9999995}
+        - {x: 29, y: -4.9999995}
+        - {x: 32, y: -3}
+        - {x: 32, y: 6}
+        - {x: 31, y: 8}
+      - - {x: 13, y: 29}
+        - {x: 7, y: 22.999998}
+        - {x: 4, y: 14.999999}
+        - {x: 8, y: 11}
+        - {x: 9.999999, y: 11}
+        - {x: 14, y: 14}
+        - {x: 19, y: 25}
+        - {x: 14.999999, y: 29}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ecc27ba04f4669a7f9972bdfaa770b
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoundedCorner-5px
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 402
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 16, y: -16}
+        - {x: -16, y: -16}
+        - {x: -16, y: 16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -14.999999}
+        - {x: -14.999999, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c680192e268540ccab255b864b08da67
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: console-64
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 204.07613
+        width: 64
+        height: 61.897125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49960122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 17, y: -14.024683}
+        - {x: -17, y: -14.024683}
+        - {x: -17, y: 8.975317}
+        - {x: -9, y: 8.975317}
+        - {x: 17, y: -6.024683}
+        - {x: 18, y: -9.024683}
+        - {x: 18, y: -13.024683}
+      - - {x: -31, y: -31.024683}
+        - {x: -32, y: -30.024685}
+        - {x: -32, y: 29.975319}
+        - {x: -31, y: 30.975317}
+        - {x: 32, y: 30.975317}
+        - {x: 32, y: -31.024683}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b3df2089dfe445586438fdd0b412f7f
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoundedCorner-2px@2x
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 4, y: 4, z: 4, w: 4}
+      outline:
+      - - {x: 32, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 32}
+        - {x: 32, y: 32}
+      physicsShape:
+      - - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+        - {x: 32, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c4d2066ab6427a924c7336be6fd12f
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: refresh-50
+      rect:
+        serializedVersion: 2
+        x: 409.0761
+        y: 270.02676
+        width: 45.847755
+        height: 45.946495
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.50000006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 12.000002, y: -22.999998}
+        - {x: -7.999998, y: -22.999998}
+        - {x: -7.999998, y: -16.999998}
+        - {x: -19.999998, y: -16.999998}
+        - {x: -22.999998, y: -11.999998}
+        - {x: -22.999998, y: -2.999998}
+        - {x: -15.999998, y: 16.000002}
+        - {x: -14.999999, y: 19.000002}
+        - {x: -11.999998, y: 23.000002}
+        - {x: 8.000002, y: 23.000002}
+        - {x: 8.000002, y: 16.000002}
+        - {x: 10.000002, y: 17.000002}
+        - {x: 18.000002, y: 17.000002}
+        - {x: 23.000002, y: 11.000002}
+        - {x: 23.000002, y: 4.000002}
+        - {x: 16.000002, y: -15.999998}
+        - {x: 15.000003, y: -18.999998}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7782c50874410e967b7a4a733e7861
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NumberButton_Outline@2x
+      rect:
+        serializedVersion: 2
+        x: 260.0761
+        y: 0.076120496
+        width: 127.84776
+        height: 127.84776
+      alignment: 9
+      pivot: {x: 0.49999997, y: 0.49999997}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 52.999992, y: 13.999996}
+        - {x: 50.999996, y: 17.999996}
+        - {x: 50.999996, y: 19.999996}
+        - {x: 45.999996, y: 28.999996}
+        - {x: 38.999996, y: 37.999996}
+        - {x: 36.999996, y: 38.999996}
+        - {x: 32.999996, y: 43.999996}
+        - {x: 31.999996, y: 43.999996}
+        - {x: 28.999996, y: 45.999996}
+        - {x: 19.999996, y: 50.999996}
+        - {x: 14.999997, y: 51.999996}
+        - {x: 13.999996, y: 52.999992}
+        - {x: 9.999996, y: 52.999992}
+        - {x: 8.999996, y: 54}
+        - {x: 0.9999962, y: 54}
+        - {x: -0.0000038146973, y: 54.999996}
+        - {x: -1.0000038, y: 54}
+        - {x: -9.000004, y: 54}
+        - {x: -10.000004, y: 52.999992}
+        - {x: -14.000004, y: 52.999992}
+        - {x: -18.000004, y: 50.999996}
+        - {x: -20.000004, y: 50.999996}
+        - {x: -29.000004, y: 45.999996}
+        - {x: -38.000004, y: 38.999996}
+        - {x: -39.000004, y: 36.999996}
+        - {x: -43.000004, y: 33.999996}
+        - {x: -43.000004, y: 32.999996}
+        - {x: -46.000004, y: 28.999996}
+        - {x: -51.000004, y: 19.999996}
+        - {x: -52.000004, y: 14.999997}
+        - {x: -53, y: 13.999996}
+        - {x: -53, y: 9.999996}
+        - {x: -54.000008, y: 8.999996}
+        - {x: -54.000008, y: 0.9999962}
+        - {x: -55.000004, y: -0.0000038146973}
+        - {x: -54.000008, y: -1.0000038}
+        - {x: -54.000008, y: -9.000004}
+        - {x: -53, y: -10.000004}
+        - {x: -53, y: -14.000004}
+        - {x: -51.000004, y: -18.000004}
+        - {x: -51.000004, y: -20.000004}
+        - {x: -46.000004, y: -29.000004}
+        - {x: -39.000004, y: -38.000004}
+        - {x: -37.000004, y: -39.000004}
+        - {x: -33.000004, y: -44.000004}
+        - {x: -32.000004, y: -44.000004}
+        - {x: -29.000004, y: -46.000004}
+        - {x: -20.000004, y: -51.000004}
+        - {x: -15.000005, y: -52.000004}
+        - {x: -14.000004, y: -53}
+        - {x: -10.000004, y: -53}
+        - {x: -9.000004, y: -54.000008}
+        - {x: -1.0000038, y: -54.000008}
+        - {x: -0.0000038146973, y: -55.000004}
+        - {x: 0.9999962, y: -54.000008}
+        - {x: 8.999996, y: -54.000008}
+        - {x: 9.999996, y: -53}
+        - {x: 13.999996, y: -53}
+        - {x: 17.999996, y: -51.000004}
+        - {x: 19.999996, y: -51.000004}
+        - {x: 28.999996, y: -46.000004}
+        - {x: 31.999996, y: -44.000004}
+        - {x: 32.999996, y: -44.000004}
+        - {x: 37.999996, y: -39.000004}
+        - {x: 38.999996, y: -37.000004}
+        - {x: 43.999996, y: -33.000004}
+        - {x: 43.999996, y: -32.000004}
+        - {x: 45.999996, y: -29.000004}
+        - {x: 50.999996, y: -20.000004}
+        - {x: 51.999996, y: -15.000005}
+        - {x: 52.999992, y: -14.000004}
+        - {x: 52.999992, y: -10.000004}
+        - {x: 54, y: -9.000004}
+        - {x: 54, y: -1.0000038}
+        - {x: 54.999996, y: -0.0000038146973}
+        - {x: 54, y: 0.9999962}
+        - {x: 54, y: 8.999996}
+        - {x: 52.999992, y: 9.999996}
+      physicsShape:
+      - - {x: 63.999996, y: -14.000004}
+        - {x: 63.999996, y: 7.999996}
+        - {x: 60.999996, y: 19.999994}
+        - {x: 55.999996, y: 31.999996}
+        - {x: 52.999992, y: 36.999996}
+        - {x: 41.999996, y: 49.999996}
+        - {x: 20.999996, y: 61.999996}
+        - {x: 11.999996, y: 63.999996}
+        - {x: -8.000004, y: 63.999996}
+        - {x: -26.000004, y: 59.999992}
+        - {x: -37.000004, y: 53.999992}
+        - {x: -53, y: 36.999996}
+        - {x: -62.000004, y: 20.999996}
+        - {x: -64, y: 11.999996}
+        - {x: -64, y: -13.000004}
+        - {x: -56.000004, y: -34.000004}
+        - {x: -49, y: -42.000004}
+        - {x: -41.000004, y: -49}
+        - {x: -34.000004, y: -56.000004}
+        - {x: -14.000004, y: -64}
+        - {x: 7.999996, y: -64}
+        - {x: 25.999996, y: -60}
+        - {x: 36.999996, y: -54}
+        - {x: 53.999992, y: -37.000004}
+      - - {x: -18.000004, y: -52.000004}
+        - {x: -29.000004, y: -47.000004}
+        - {x: -36.000004, y: -42.000004}
+        - {x: -47.000004, y: -29.000004}
+        - {x: -52.000004, y: -18.000004}
+        - {x: -54, y: -9.000004}
+        - {x: -54, y: 8.999996}
+        - {x: -52.000004, y: 12.999996}
+        - {x: -52.000004, y: 19.999994}
+        - {x: -42.000004, y: 35.999996}
+        - {x: -29.000004, y: 46.999996}
+        - {x: -18.000004, y: 51.999996}
+        - {x: -9.000004, y: 53.999992}
+        - {x: 7.999996, y: 54.999996}
+        - {x: 8.999996, y: 53.999992}
+        - {x: 19.999994, y: 51.999996}
+        - {x: 35.999996, y: 41.999996}
+        - {x: 46.999996, y: 28.999996}
+        - {x: 51.999996, y: 17.999996}
+        - {x: 53.999992, y: 8.999996}
+        - {x: 54.999996, y: -8.000004}
+        - {x: 53.999992, y: -9.000004}
+        - {x: 51.999996, y: -20.000002}
+        - {x: 41.999996, y: -36.000004}
+        - {x: 28.999996, y: -47.000004}
+        - {x: 17.999996, y: -52.000004}
+        - {x: 8.999996, y: -54}
+        - {x: 7.999996, y: -55.000004}
+        - {x: -9.000004, y: -54}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73a41f8404d4172905ec4eb0c0ceca3
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinDot_Fill@2x
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 402
+        width: 30
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15.000001, y: -15.000001}
+        - {x: -15.000001, y: 15.000001}
+        - {x: 15.000001, y: 15.000001}
+        - {x: 15.000001, y: -15.000001}
+      physicsShape:
+      - - {x: -12, y: 14.999999}
+        - {x: -14.999999, y: 9.999999}
+        - {x: -14.999999, y: -9}
+        - {x: -9.999999, y: -14.999999}
+        - {x: 9, y: -14.999999}
+        - {x: 14.999999, y: -9}
+        - {x: 14.999999, y: 14}
+        - {x: 11, y: 14.999999}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37db05b9df2544d3a7e12f8faf017491
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NumberButton_Fill@2x
+      rect:
+        serializedVersion: 2
+        x: 0.076120496
+        y: 208.07613
+        width: 127.84776
+        height: 127.84776
+      alignment: 9
+      pivot: {x: 0.49999997, y: 0.49999997}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -50.000004, y: -64}
+        - {x: -64, y: -34.000004}
+        - {x: -64, y: 44.999996}
+        - {x: -40.000004, y: 63.999996}
+        - {x: 30.999996, y: 63.999996}
+        - {x: 62.999996, y: 52.999992}
+        - {x: 63.999996, y: 49.999996}
+        - {x: 63.999996, y: -28.000004}
+        - {x: 54.999996, y: -64}
+      physicsShape:
+      - - {x: 63.999996, y: -14.000004}
+        - {x: 63.999996, y: 7.999996}
+        - {x: 60.999996, y: 19.999994}
+        - {x: 55.999996, y: 31.999996}
+        - {x: 52.999992, y: 36.999996}
+        - {x: 41.999996, y: 49.999996}
+        - {x: 20.999996, y: 61.999996}
+        - {x: 11.999996, y: 63.999996}
+        - {x: -8.000004, y: 63.999996}
+        - {x: -26.000004, y: 59.999992}
+        - {x: -37.000004, y: 53.999992}
+        - {x: -53, y: 36.999996}
+        - {x: -62.000004, y: 20.999996}
+        - {x: -64, y: 11.999996}
+        - {x: -64, y: -13.000004}
+        - {x: -56.000004, y: -34.000004}
+        - {x: -49, y: -42.000004}
+        - {x: -41.000004, y: -49}
+        - {x: -34.000004, y: -56.000004}
+        - {x: -14.000004, y: -64}
+        - {x: 7.999996, y: -64}
+        - {x: 25.999996, y: -60}
+        - {x: 36.999996, y: -54}
+        - {x: 53.999992, y: -37.000004}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cec0109b1f048b486604de65af2c584
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: open-dropdown-50
+      rect:
+        serializedVersion: 2
+        x: 388.0761
+        y: 373.0761
+        width: 48.847755
+        height: 28.847757
+      alignment: 9
+      pivot: {x: 0.48976415, y: 0.5173324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3.499998, y: -14.500001}
+        - {x: -24.499998, y: 8.5}
+        - {x: -24.499998, y: 14.5}
+        - {x: 21.500002, y: 14.5}
+        - {x: 24.500002, y: 12.5}
+        - {x: 24.500002, y: 6.5}
+        - {x: 0.5000019, y: -14.500001}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b392606eba9b466eb8f36d83a1a94cda
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collapse-32
+      rect:
+        serializedVersion: 2
+        x: 187.07613
+        y: 456.0761
+        width: 29.84776
+        height: 18.84776
+      alignment: 9
+      pivot: {x: 0.5, y: 0.42041495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 15.000001, y: -9.5}
+        - {x: -15.000001, y: -9.5}
+        - {x: -15.000001, y: -0.5}
+        - {x: -2, y: 9.5}
+        - {x: 2, y: 9.5}
+        - {x: 15.000001, y: -3.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5f17e5cdc541168fbed52b9355bb64
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo@2x
+      rect:
+        serializedVersion: 2
+        x: 0.026751041
+        y: 340.02676
+        width: 357.89713
+        height: 35.946495
+      alignment: 9
+      pivot: {x: 0.50006896, y: 0.50000006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 179.02469, y: -17.999998}
+        - {x: 111.02469, y: -17.999998}
+        - {x: 111.02469, y: 18.000002}
+        - {x: 178.02469, y: 18.000002}
+        - {x: 179.02469, y: 13.000002}
+      - - {x: 106.02468, y: -17.999998}
+        - {x: 73.02469, y: -17.999998}
+        - {x: 73.02469, y: -16.999998}
+        - {x: 71.02469, y: -17.999998}
+        - {x: 37.02469, y: -17.999998}
+        - {x: 37.02469, y: 16.000002}
+        - {x: 42.02469, y: 18.000002}
+        - {x: 68.02469, y: 18.000002}
+        - {x: 73.02469, y: 14.000002}
+        - {x: 73.02469, y: 18.000002}
+        - {x: 107.0247, y: 18.000002}
+        - {x: 109.02469, y: 17.000002}
+        - {x: 109.02469, y: -16.999998}
+      - - {x: 32.02469, y: -17.999998}
+        - {x: 0.02468872, y: -17.999998}
+        - {x: 0.02468872, y: 18.000002}
+        - {x: 36.02469, y: 18.000002}
+        - {x: 36.02469, y: -16.999998}
+      - - {x: -3.9753113, y: -17.999998}
+        - {x: -68.97531, y: -17.999998}
+        - {x: -68.97531, y: 18.000002}
+        - {x: -4.9753113, y: 18.000002}
+        - {x: -0.9753113, y: 14.000002}
+        - {x: -0.9753113, y: -14.999999}
+      - - {x: -142.97531, y: -17.999998}
+        - {x: -178.97531, y: -17.999998}
+        - {x: -178.97531, y: 17.000002}
+        - {x: -173.97531, y: 18.000002}
+        - {x: -142.97531, y: 18.000002}
+        - {x: -106.97532, y: 18.000002}
+        - {x: -71.97531, y: 18.000002}
+        - {x: -70.97531, y: 14.000002}
+        - {x: -70.97531, y: -17.999998}
+        - {x: -106.97532, y: -17.999998}
+      physicsShape:
+      - - {x: -177.97531, y: 18.000002}
+        - {x: -177.97531, y: -2.999998}
+        - {x: -173.97531, y: -3.999998}
+        - {x: -177.97531, y: -8.999998}
+        - {x: -177.97531, y: -12.999998}
+        - {x: -174.97531, y: -17.999998}
+        - {x: -143.97531, y: -17.999998}
+        - {x: -142.97531, y: -14.999997}
+        - {x: -142.97531, y: 18.000002}
+      - - {x: -141.97531, y: 17.000002}
+        - {x: -141.97531, y: -17.999998}
+        - {x: -106.9753, y: -17.999998}
+        - {x: -106.9753, y: 15.000001}
+        - {x: -107.9753, y: 17.000002}
+      - - {x: -73.97531, y: 18.000002}
+        - {x: -105.9753, y: 18.000002}
+        - {x: -105.9753, y: -15.999998}
+        - {x: -104.9753, y: -17.999998}
+        - {x: -74.97531, y: -17.999998}
+        - {x: -70.97531, y: -12.999998}
+        - {x: -70.97531, y: 14.000002}
+      - - {x: -68.97531, y: 17.000002}
+        - {x: -68.97531, y: -16.999998}
+        - {x: -66.9753, y: -17.999998}
+        - {x: -36.97531, y: -17.999998}
+        - {x: -35.97531, y: -15.999998}
+        - {x: -35.97531, y: 17.000002}
+      - - {x: -35.97531, y: 18.000002}
+        - {x: -35.97531, y: -17.999998}
+        - {x: -4.975311, y: -17.999998}
+        - {x: -0.9753113, y: -14.999997}
+        - {x: -0.9753113, y: 9.000002}
+        - {x: -2.9753113, y: 18.000002}
+      - - {x: 1.0246887, y: 18.000002}
+        - {x: 1.0246887, y: -17.999998}
+        - {x: 32.02469, y: -17.999998}
+        - {x: 36.02469, y: -11.999998}
+        - {x: 36.02469, y: 18.000002}
+      - - {x: 52.02469, y: 5.0000014}
+        - {x: 72.02469, y: 4.000002}
+        - {x: 73.02468, y: 7.000002}
+        - {x: 73.02468, y: 13.000002}
+        - {x: 69.02469, y: 18.000002}
+        - {x: 38.02469, y: 18.000002}
+        - {x: 38.02469, y: -17.999998}
+        - {x: 72.02469, y: -17.999998}
+        - {x: 73.02468, y: -13.999998}
+        - {x: 73.02468, y: 4.000002}
+        - {x: 71.02469, y: 4.000002}
+      - - {x: 107.02468, y: 4.000002}
+        - {x: 88.02469, y: 5.0000014}
+        - {x: 108.02468, y: 4.000002}
+        - {x: 109.02469, y: 5.0000014}
+        - {x: 109.02469, y: 14.000002}
+        - {x: 108.02468, y: 18.000002}
+        - {x: 74.02469, y: 18.000002}
+        - {x: 74.02469, y: -15.999998}
+        - {x: 75.02469, y: -17.999998}
+        - {x: 106.02468, y: -17.999998}
+        - {x: 109.02469, y: -12.999998}
+        - {x: 109.02469, y: 2.000002}
+      - - {x: 111.02469, y: 17.000002}
+        - {x: 111.02469, y: -15.999998}
+        - {x: 113.02469, y: -17.999998}
+        - {x: 143.02469, y: -17.999998}
+        - {x: 144.02469, y: -15.999998}
+        - {x: 144.02469, y: 17.000002}
+      - - {x: 144.02469, y: 17.000002}
+        - {x: 144.02469, y: -17.999998}
+        - {x: 179.02469, y: -17.999998}
+        - {x: 179.02469, y: 16.000002}
+        - {x: 175.02469, y: 17.000002}
+      - - {x: -94.97531, y: 7.000002}
+        - {x: -82.97531, y: 7.000002}
+        - {x: -82.97531, y: -6.999998}
+        - {x: -94.97531, y: -6.999998}
+      - - {x: -24.975311, y: -5.999998}
+        - {x: -12.975311, y: -5.999998}
+        - {x: -12.975311, y: -6.999998}
+        - {x: -24.975311, y: -6.999998}
+      - - {x: -132.97531, y: 8.000002}
+        - {x: -115.97531, y: 8.000002}
+        - {x: -115.97531, y: 3.000002}
+        - {x: -132.97531, y: 3.000002}
+      - - {x: 155.02469, y: 6.000002}
+        - {x: 167.02469, y: 6.000002}
+        - {x: 167.02469, y: 4.000002}
+        - {x: 155.02469, y: 4.000002}
+      - - {x: -24.975311, y: 7.000002}
+        - {x: -13.975311, y: 7.000002}
+        - {x: -13.975311, y: 6.000002}
+        - {x: -24.975311, y: 6.000002}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1939f2249af46fd837adf8ef3ef91d9
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pin-64
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 380
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: -32}
+        - {x: -32, y: -32}
+        - {x: -32, y: 3}
+        - {x: -31, y: 15.000001}
+        - {x: 2, y: 32}
+        - {x: 26, y: 32}
+        - {x: 32, y: 19}
+        - {x: 32, y: 8}
+        - {x: 13, y: -24}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea0024a35b344e978e4ad2193eff67ee
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      refresh-50: 21300056
+      Filter-50: 21300002
+      Logo: 21300006
+      Alert: 21300044
+      collapse-32: 21300066
+      spider-64: 21300004
+      open-dropdown-50: 21300064
+      PinDot_Outline@2x: 21300020
+      RoundedCorner-2px: 21300036
+      trash2-32: 21300040
+      console-64: 21300052
+      trash2-50: 21300022
+      close-50: 21300046
+      menu-50: 21300034
+      menu-32: 21300038
+      loading@2x: 21300048
+      RoundedCorner-2px@2x: 21300054
+      heart_monitor-64: 21300016
+      Circle: 21300008
+      message-64: 21300032
+      RoundedCorner-5px: 21300050
+      down-50: 21300042
+      pin-64: 21300070
+      footer_lodyas: 21300030
+      RoundedCorner-5px@2x: 21300026
+      NumberButton_Outline@2x: 21300058
+      PinDot_Fill@2x: 21300060
+      info-64: 21300010
+      NumberButton_Fill@2x: 21300062
+      clipboard-50: 21300014
+      feedback-64: 21300018
+      stompy_white_128: 21300000
+      menu-25: 21300024
+      pin-50: 21300028
+      outline-64: 21300012
+      Logo@2x: 21300068
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
