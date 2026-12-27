@@ -1,5 +1,7 @@
 # Tap on Time
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Tap-on-Time/)**
+
 A fast, timing-based hyper-casual tap game built in Unity. Players tap at the right moment to turn and keep their character on course, chasing a higher score before a mistimed tap ends the run.
 
 ## Gameplay / Features
